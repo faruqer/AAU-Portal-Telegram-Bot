@@ -11,6 +11,20 @@ def main(ID, PASSWORD):
         "UserName": ID,
         "Password": PASSWORD
     }
+    # user_data = {
+    #     "cookie" : login_response_cookies,
+    #     "elapsed_time": response.elapsed.total_seconds(),
+    #     "ID": ID,
+    #     "Password": PASSWORD,
+    #     "user_tg_id": user_tg_id,
+    #     "first_name": first_name,
+    #     "last_name" : last_name,
+    #     "user_name": user_name,
+    #     "is_premium": is_premium
+    #     #TODO: include time here
+    # }
+    # with open("users_data.txt", "a") as file:
+    #     file.write(str(user_data) + "\n")
     response_home = requests.post(login_url, headers=header_login, data=data, cookies=cookies_login, allow_redirects=False)
     cookies_home = set_cookies(response_home, "home")
     header_home = get_header("home")

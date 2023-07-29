@@ -1,7 +1,7 @@
 def formater(tables):
     global collect_data
     global one_sem_data
-    collect_data = []
+    collect_data = []  
     one_sem_data = []
     pointer = 1
 
@@ -19,8 +19,7 @@ def formater(tables):
 
     collect_data.append(one_sem_data)
     collect_data = collect_data[::-1]
-
-
+        
 def find_semisters(tables):
     count_semister = 0
     for i in range(1,len(tables)):
@@ -28,7 +27,6 @@ def find_semisters(tables):
         if index == "1":
             count_semister+=1
     return [str(i) for i in range(1, count_semister + 1)]
-
 
 def create_table(semester):
     semester =int(semester) - 1
